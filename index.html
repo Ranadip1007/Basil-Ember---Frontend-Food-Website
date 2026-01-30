@@ -1,0 +1,759 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zestyra | Online Food Delivery</title>
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" href="images/favicon.png">
+</head>
+
+<body>
+
+<header class="header">
+  <a href="#home" class="logo">🍴 Zestyra</a>
+
+  <nav class="navbar">
+    <a href="#home" class="active">Home</a>
+    <a href="#dishes">Dishes</a>
+    <a href="#menu">Menu</a>
+    <a href="#order">Order</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <div class="icons">
+    <i class="fas fa-bars" id="menu-bars"></i>
+    <i class="fas fa-search" id="search-icon"></i>
+    <a href="#" class="fas fa-heart"></a>
+    <a href="#added-to-cart" class="fas fa-shopping-cart" id="cart-icon">
+      <span class="cart-badge" id="cart-badge">0</span>
+    </a>
+    <a href="#" class="fas fa-user"></a>
+  </div>
+</header>
+
+<!-- Mini Cart Popup -->
+<div class="mini-cart-popup" id="mini-cart-popup">
+  <div class="mini-cart-header">
+    <h3><i class="fas fa-shopping-cart"></i> My Cart</h3>
+    <span class="mini-cart-count" id="mini-cart-count">0 items</span>
+  </div>
+  <div class="mini-cart-items" id="mini-cart-items">
+    <div class="mini-cart-empty">
+      <i class="fas fa-shopping-bag"></i>
+      <p>Your cart is empty</p>
+    </div>
+  </div>
+  <div class="mini-cart-footer">
+    <div class="mini-cart-total">
+      <span>Total:</span>
+      <span id="mini-cart-total">₹0</span>
+    </div>
+    <a href="#added-to-cart" class="mini-cart-view-btn">View Cart</a>
+  </div>
+</div>
+
+<!-- SEARCH FORM (Optional, based on icon) -->
+<form action="" id="search-form">
+  <input type="search" placeholder="search here..." id="search-box">
+  <label for="search-box" class="fas fa-search"></label>
+  <i class="fas fa-times" id="close"></i>
+</form>
+
+<!-- HERO SECTION (SLIDER) -->
+<section class="home" id="home">
+    <div class="swiper home-slider">
+        <div class="swiper-wrapper">
+
+            <div class="swiper-slide slide">
+                <div class="content">
+                    <span>Our Special Dish</span>
+                    <h3>Generic Spicy Noodles</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sit natus dolor cumque?</p>
+                    <a href="#menu" class="btn">Order Now</a>
+                </div>
+                <div class="image">
+                    <img src="images/home-img-1.png" alt="">
+                </div>
+            </div>
+
+            <div class="swiper-slide slide">
+                <div class="content">
+                    <span>Our Special Dish</span>
+                    <h3>Fried Chicken</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sit natus dolor cumque?</p>
+                    <a href="#menu" class="btn">Order Now</a>
+                </div>
+                <div class="image">
+                    <img src="images/home-img-2.png" alt="">
+                </div>
+            </div>
+
+            <div class="swiper-slide slide">
+                <div class="content">
+                    <span>Our Special Dish</span>
+                    <h3>Hot Pizza</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sit natus dolor cumque?</p>
+                    <a href="#menu" class="btn">Order Now</a>
+                </div>
+                <div class="image">
+                    <img src="images/home-img-3.png" alt="">
+                </div>
+            </div>
+
+        </div>
+        <div class="swiper-pagination"></div>
+    </div>
+</section>
+
+<!-- DISHES -->
+<section class="dishes" id="dishes">
+  <h2>Popular Dishes</h2>
+  <div class="grid">
+    <div class="card" data-name="Tasty Burger" data-price="159" data-image="images/dish-1.png">
+      <img src="images/dish-1.png">
+      <h3>Tasty Burger</h3>
+      <div class="stars">
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star-half-alt"></i>
+      </div>
+      <span>₹159</span>
+      <div class="btn-container">
+        <a href="#" class="btn add-to-cart-btn">Add to Cart</a>
+        <a href="#" class="fas fa-heart heart-btn"></a>
+      </div>
+    </div>
+
+    <div class="card" data-name="Fried Chicken" data-price="249" data-image="images/dish-2.png">
+      <img src="images/dish-2.png">
+      <h3>Fried Chicken</h3>
+      <div class="stars">
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+      </div>
+      <span>₹249</span>
+      <div class="btn-container">
+        <a href="#" class="btn add-to-cart-btn">Add to Cart</a>
+        <a href="#" class="fas fa-heart heart-btn"></a>
+      </div>
+    </div>
+
+    <div class="card" data-name="Roast Chicken" data-price="299" data-image="images/dish-3.png">
+      <img src="images/dish-3.png">
+      <h3>Roast Chicken</h3>
+      <div class="stars">
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star-half-alt"></i>
+      </div>
+      <span>₹299</span>
+      <div class="btn-container">
+        <a href="#" class="btn add-to-cart-btn">Add to Cart</a>
+        <a href="#" class="fas fa-heart heart-btn"></a>
+      </div>
+    </div>
+
+    <div class="card" data-name="Hot Pizza" data-price="399" data-image="images/dish-4.png">
+      <img src="images/dish-4.png">
+      <h3>Hot Pizza</h3>
+      <div class="stars">
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+      </div>
+      <span>₹399</span>
+      <div class="btn-container">
+        <a href="#" class="btn add-to-cart-btn">Add to Cart</a>
+        <a href="#" class="fas fa-heart heart-btn"></a>
+      </div>
+    </div>
+
+    <div class="card" data-name="Delicious Cake" data-price="199" data-image="images/dish-5.png">
+      <img src="images/dish-5.png">
+      <h3>Delicious Cake</h3>
+      <div class="stars">
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star-half-alt"></i>
+      </div>
+      <span>₹199</span>
+      <div class="btn-container">
+        <a href="#" class="btn add-to-cart-btn">Add to Cart</a>
+        <a href="#" class="fas fa-heart heart-btn"></a>
+      </div>
+    </div>
+
+    <div class="card" data-name="Healthy Salad" data-price="199" data-image="images/dish-6.png">
+      <img src="images/dish-6.png">
+      <h3>Healthy Salad</h3>
+      <div class="stars">
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star-half-alt"></i>
+      </div>
+      <span>₹199</span>
+      <div class="btn-container">
+        <a href="#" class="btn add-to-cart-btn">Add to Cart</a>
+        <a href="#" class="fas fa-heart heart-btn"></a>
+      </div>
+    </div>
+
+    <div class="card" data-name="Spicy Noodles" data-price="249" data-image="images/dish-1.png">
+      <img src="images/dish-1.png">
+      <h3>Spicy Noodles</h3>
+      <div class="stars">
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+      </div>
+      <span>₹249</span>
+      <div class="btn-container">
+        <a href="#" class="btn add-to-cart-btn">Add to Cart</a>
+        <a href="#" class="fas fa-heart heart-btn"></a>
+      </div>
+    </div>
+
+    <div class="card" data-name="Crispy Chicken" data-price="299" data-image="images/dish-2.png">
+      <img src="images/dish-2.png">
+      <h3>Crispy Chicken</h3>
+      <div class="stars">
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+      </div>
+      <span>₹299</span>
+      <div class="btn-container">
+        <a href="#" class="btn add-to-cart-btn">Add to Cart</a>
+        <a href="#" class="fas fa-heart heart-btn"></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MENU -->
+<section class="menu" id="menu">
+  <h2>Our Menu</h2>
+  <div class="grid">
+
+    <div class="menu-item" data-name="Delicious Pizza" data-price="299" data-image="images/menu-1.jpg">
+      <div class="icons">
+        <a href="#" class="fas fa-heart"></a>
+      </div>
+      <img src="images/menu-1.jpg" alt="Delicious Pizza">
+      <h3>Delicious Pizza</h3>
+      <div class="stars">
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star-half-alt"></i>
+      </div>
+      <span>₹299</span>
+      <a href="#" class="btn menu-add-to-cart-btn">Add to Cart</a>
+    </div>
+
+    <div class="menu-item" data-name="Cheese Burger" data-price="199" data-image="images/menu-2.jpg">
+      <div class="icons">
+        <a href="#" class="fas fa-heart"></a>
+      </div>
+      <img src="images/menu-2.jpg" alt="Cheese Burger">
+      <h3>Cheese Burger</h3>
+      <div class="stars">
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+      </div>
+      <span>₹199</span>
+      <a href="#" class="btn menu-add-to-cart-btn">Add to Cart</a>
+    </div>
+
+    <div class="menu-item" data-name="Fluffy Pancakes" data-price="149" data-image="images/menu-3.jpg">
+      <div class="icons">
+        <a href="#" class="fas fa-heart"></a>
+      </div>
+      <img src="images/menu-3.jpg" alt="Pancakes">
+      <h3>Fluffy Pancakes</h3>
+      <div class="stars">
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star-half-alt"></i>
+      </div>
+      <span>₹149</span>
+      <a href="#" class="btn menu-add-to-cart-btn">Add to Cart</a>
+    </div>
+
+    <div class="menu-item" data-name="Vanilla Ice Cream" data-price="99" data-image="images/menu-4.jpg">
+      <div class="icons">
+        <a href="#" class="fas fa-heart"></a>
+      </div>
+      <img src="images/menu-4.jpg" alt="Ice Cream">
+      <h3>Vanilla Ice Cream</h3>
+      <div class="stars">
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star-half-alt"></i>
+      </div>
+      <span>₹99</span>
+      <a href="#" class="btn menu-add-to-cart-btn">Add to Cart</a>
+    </div>
+
+    <div class="menu-item" data-name="Cold Drinks" data-price="79" data-image="images/menu-5.jpg">
+      <div class="icons">
+        <a href="#" class="fas fa-heart"></a>
+      </div>
+      <img src="images/menu-5.jpg" alt="Cold Drinks">
+      <h3>Cold Drinks</h3>
+      <div class="stars">
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="far fa-star"></i>
+      </div>
+      <span>₹79</span>
+      <a href="#" class="btn menu-add-to-cart-btn">Add to Cart</a>
+    </div>
+
+    <div class="menu-item" data-name="Tasty Sweets" data-price="129" data-image="images/menu-6.jpg">
+      <div class="icons">
+        <a href="#" class="fas fa-heart"></a>
+      </div>
+      <img src="images/menu-6.jpg" alt="Sweets">
+      <h3>Tasty Sweets</h3>
+      <div class="stars">
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+      </div>
+      <span>₹129</span>
+      <a href="#" class="btn menu-add-to-cart-btn">Add to Cart</a>
+    </div>
+
+    <div class="menu-item" data-name="Healthy Breakfast" data-price="179" data-image="images/menu-7.jpg">
+      <div class="icons">
+        <a href="#" class="fas fa-heart"></a>
+      </div>
+      <img src="images/menu-7.jpg" alt="Breakfast">
+      <h3>Healthy Breakfast</h3>
+      <div class="stars">
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star-half-alt"></i>
+      </div>
+      <span>₹179</span>
+      <a href="#" class="btn menu-add-to-cart-btn">Add to Cart</a>
+    </div>
+
+    <div class="menu-item" data-name="Chocolate Dessert" data-price="159" data-image="images/menu-8.jpg">
+      <div class="icons">
+        <a href="#" class="fas fa-heart"></a>
+      </div>
+      <img src="images/menu-8.jpg" alt="Dessert">
+      <h3>Chocolate Dessert</h3>
+      <div class="stars">
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+      </div>
+      <span>₹159</span>
+      <a href="#" class="btn menu-add-to-cart-btn">Add to Cart</a>
+    </div>
+
+  </div>
+</section>
+
+<!-- ADDED TO CART -->
+<section class="added-to-cart" id="added-to-cart">
+  <div class="cart-container">
+    <!-- Cart Header -->
+    <div class="cart-header-section">
+      <div class="cart-title">
+        <i class="fas fa-shopping-cart"></i>
+        <h2>Your Cart</h2>
+        <span class="item-count" id="item-count">(0 items)</span>
+      </div>
+      <!-- <button class="close-cart-btn" id="close-cart-section">
+        <i class="fas fa-times"></i>
+      </button> -->
+    </div>
+
+    <!-- Cart Content -->
+    <div class="cart-content-wrapper">
+      <!-- Left Column: Cart Items + Recommendations -->
+      <div class="cart-left-column">
+        <!-- Cart Items List -->
+        <div class="cart-items-list" id="cart-items-list">
+          <div class="empty-cart-message">
+            <i class="fas fa-shopping-bag"></i>
+            <p>Your cart is empty</p>
+            <span>Add items from our dishes to get started</span>
+            <a href="#dishes" class="btn">Browse Dishes</a>
+          </div>
+          <!-- Dynamic cart items will be inserted here -->
+        </div>
+
+        <!-- Recommended Add-ons -->
+        <div class="recommended-addons" id="recommended-addons" style="display: none;">
+          <h3><i class="fas fa-plus-circle"></i> Frequently Added Together</h3>
+          <div class="addons-list" id="addons-list">
+            <!-- Dynamic add-ons will be inserted here -->
+          </div>
+          <div class="explore-more-container">
+            <a href="#dishes" class="explore-more-btn">
+              <span>Explore More Dishes</span>
+              <i class="fas fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Cart Summary Sidebar -->
+      <div class="cart-summary-sidebar">
+        <!-- Promo Code -->
+        <div class="promo-section">
+          <h3><i class="fas fa-tag"></i> Have a Promo Code?</h3>
+          <div class="promo-input-group">
+            <input type="text" id="promo-code" placeholder="Enter code">
+            <button class="apply-promo-btn" id="apply-promo">Apply</button>
+          </div>
+          <div class="promo-message" id="promo-message"></div>
+        </div>
+
+        <!-- Price Breakdown -->
+        <div class="price-breakdown">
+          <h3>Order Summary</h3>
+          <div class="breakdown-item">
+            <span>Item Subtotal:</span>
+            <span id="subtotal-amount">₹0</span>
+          </div>
+          <div class="breakdown-item">
+            <span>Delivery Fee:</span>
+            <span id="delivery-fee">₹40</span>
+          </div>
+          <div class="breakdown-item">
+            <span>Platform Fee:</span>
+            <span id="platform-fee">₹5</span>
+          </div>
+          <div class="breakdown-item">
+            <span>Taxes & Fees:</span>
+            <span id="taxes-amount">₹0</span>
+          </div>
+          <div class="breakdown-item discount" id="discount-section" style="display: none;">
+            <span><i class="fas fa-tag"></i> Discount:</span>
+            <span class="discount-value" id="discount-amount">-₹0</span>
+          </div>
+          <div class="breakdown-item savings" id="savings-section" style="display: none;">
+            <span><i class="fas fa-piggy-bank"></i> You're Saving:</span>
+            <span class="savings-value" id="savings-amount">₹0</span>
+          </div>
+          <div class="breakdown-divider"></div>
+          <div class="breakdown-item total">
+            <span>Total Amount:</span>
+            <span id="total-amount">₹0</span>
+          </div>
+        </div>
+
+        <!-- Delivery Info -->
+        <div class="delivery-info">
+          <div class="delivery-time">
+            <i class="fas fa-clock"></i>
+            <span>Estimated Delivery: <strong>30-45 mins</strong></span>
+          </div>
+          <div class="secure-payment">
+            <i class="fas fa-shield-alt"></i>
+            <span>Secure Payment</span>
+          </div>
+        </div>
+
+        <!-- Address Preview -->
+        <div class="address-preview">
+          <h4><i class="fas fa-map-marker-alt"></i> Delivery Address</h4>
+          <p id="delivery-address">Please add delivery address at checkout</p>
+        </div>
+
+        <!-- Checkout Button -->
+        <button class="checkout-btn" id="checkout-btn" disabled>
+          <i class="fas fa-lock"></i>
+          <span>Proceed to Checkout</span>
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MENU -->
+<section class="menu" id="menu">
+  <h2>Our Menu</h2>
+  <div class="grid">
+
+    <div class="menu-item" data-name="Delicious Pizza" data-price="299" data-image="images/menu-1.jpg">
+      <div class="icons">
+        <a href="#" class="fas fa-heart"></a>
+      </div>
+      <img src="images/menu-1.jpg" alt="Delicious Pizza">
+      <h3>Delicious Pizza</h3>
+      <div class="stars">
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star-half-alt"></i>
+      </div>
+      <span>₹299</span>
+      <a href="#" class="btn menu-add-to-cart-btn">Add to Cart</a>
+    </div>
+
+    <div class="menu-item" data-name="Cheese Burger" data-price="199" data-image="images/menu-2.jpg">
+      <div class="icons">
+        <a href="#" class="fas fa-heart"></a>
+      </div>
+      <img src="images/menu-2.jpg" alt="Cheese Burger">
+      <h3>Cheese Burger</h3>
+      <div class="stars">
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+      </div>
+      <span>₹199</span>
+      <a href="#" class="btn menu-add-to-cart-btn">Add to Cart</a>
+    </div>
+
+    <div class="menu-item" data-name="Fluffy Pancakes" data-price="149" data-image="images/menu-3.jpg">
+      <div class="icons">
+        <a href="#" class="fas fa-heart"></a>
+      </div>
+      <img src="images/menu-3.jpg" alt="Pancakes">
+      <h3>Fluffy Pancakes</h3>
+      <div class="stars">
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star-half-alt"></i>
+      </div>
+      <span>₹149</span>
+      <a href="#" class="btn menu-add-to-cart-btn">Add to Cart</a>
+    </div>
+
+    <div class="menu-item" data-name="Vanilla Ice Cream" data-price="99" data-image="images/menu-4.jpg">
+      <div class="icons">
+        <a href="#" class="fas fa-heart"></a>
+      </div>
+      <img src="images/menu-4.jpg" alt="Ice Cream">
+      <h3>Vanilla Ice Cream</h3>
+      <div class="stars">
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star-half-alt"></i>
+      </div>
+      <span>₹99</span>
+      <a href="#" class="btn menu-add-to-cart-btn">Add to Cart</a>
+    </div>
+
+    <div class="menu-item" data-name="Cold Drinks" data-price="79" data-image="images/menu-5.jpg">
+      <div class="icons">
+        <a href="#" class="fas fa-heart"></a>
+      </div>
+      <img src="images/menu-5.jpg" alt="Cold Drinks">
+      <h3>Cold Drinks</h3>
+      <div class="stars">
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="far fa-star"></i>
+      </div>
+      <span>₹79</span>
+      <a href="#" class="btn menu-add-to-cart-btn">Add to Cart</a>
+    </div>
+
+    <div class="menu-item" data-name="Tasty Sweets" data-price="129" data-image="images/menu-6.jpg">
+      <div class="icons">
+        <a href="#" class="fas fa-heart"></a>
+      </div>
+      <img src="images/menu-6.jpg" alt="Sweets">
+      <h3>Tasty Sweets</h3>
+      <div class="stars">
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+      </div>
+      <span>₹129</span>
+      <a href="#" class="btn menu-add-to-cart-btn">Add to Cart</a>
+    </div>
+
+    <div class="menu-item" data-name="Healthy Breakfast" data-price="179" data-image="images/menu-7.jpg">
+      <div class="icons">
+        <a href="#" class="fas fa-heart"></a>
+      </div>
+      <img src="images/menu-7.jpg" alt="Breakfast">
+      <h3>Healthy Breakfast</h3>
+      <div class="stars">
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star-half-alt"></i>
+      </div>
+      <span>₹179</span>
+      <a href="#" class="btn menu-add-to-cart-btn">Add to Cart</a>
+    </div>
+
+    <div class="menu-item" data-name="Chocolate Dessert" data-price="159" data-image="images/menu-8.jpg">
+      <div class="icons">
+        <a href="#" class="fas fa-heart"></a>
+      </div>
+      <img src="images/menu-8.jpg" alt="Dessert">
+      <h3>Chocolate Dessert</h3>
+      <div class="stars">
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+      </div>
+      <span>₹159</span>
+      <a href="#" class="btn menu-add-to-cart-btn">Add to Cart</a>
+    </div>
+
+  </div>
+</section>
+
+<!-- ORDER -->
+<section class="order" id="order">
+  <h2>Place Your Order</h2>
+  <p class="order-subtitle">Fill out the form below and we'll deliver your food fresh and hot!</p>
+  <form id="order-form">
+    <div class="input-group">
+      <div class="input-box">
+        <i class="fas fa-user"></i>
+        <input type="text" placeholder="Your Name" name="name" required>
+      </div>
+      <div class="input-box">
+        <i class="fas fa-phone"></i>
+        <input type="tel" placeholder="Phone Number" name="phone" pattern="[0-9]{10}" required>
+      </div>
+    </div>
+    
+    <div class="input-group">
+      <div class="input-box">
+        <i class="fas fa-envelope"></i>
+        <input type="email" placeholder="Email Address" name="email" required>
+      </div>
+      <div class="input-box">
+        <i class="fas fa-utensils"></i>
+        <input type="text" placeholder="Food Item" name="food" required>
+      </div>
+    </div>
+
+    <div class="input-group">
+      <div class="input-box">
+        <i class="fas fa-calendar"></i>
+        <input type="date" name="date" required>
+      </div>
+      <div class="input-box">
+        <i class="fas fa-clock"></i>
+        <input type="time" name="time" required>
+      </div>
+    </div>
+
+    <div class="input-box full-width">
+      <i class="fas fa-map-marker-alt"></i>
+      <textarea placeholder="Delivery Address" name="address" required></textarea>
+    </div>
+
+    <div class="input-box full-width">
+      <i class="fas fa-comment"></i>
+      <textarea placeholder="Additional Instructions (Optional)" name="instructions" rows="3"></textarea>
+    </div>
+
+    <button type="submit" class="btn">Place Order Now</button>
+  </form>
+</section>
+
+<section class="footer" id="contact">
+
+  <div class="box-container">
+
+    <div class="box">
+      <h3>Locations</h3>
+      <a href="#">India</a>
+      <a href="#">Japan</a>
+      <a href="#">Russia</a>
+      <a href="#">USA</a>
+      <a href="#">France</a>
+    </div>
+
+    <div class="box">
+      <h3>Quick Links</h3>
+      <a href="#home">Home</a>
+      <a href="#dishes">Dishes</a>
+      <a href="#menu">Menu</a>
+      <a href="#order">Order</a>
+    </div>
+
+    <div class="box">
+      <h3>Contact Info</h3>
+      <a href="#">+91 123-456-7890</a>
+      <a href="#">+91 111-222-3333</a>
+      <a href="mailto:info@zestyra.com">info@zestyra.com</a>
+      <a href="#">Mumbai, India - 400104</a>
+    </div>
+
+    <div class="box">
+      <h3>Follow Us</h3>
+      <a href="#"><i class="fab fa-facebook-f"></i> facebook</a>
+      <a href="#"><i class="fab fa-twitter"></i> twitter</a>
+      <a href="#"><i class="fab fa-instagram"></i> instagram</a>
+      <a href="#"><i class="fab fa-linkedin"></i> linkedin</a>
+    </div>
+
+  </div>
+
+  <div class="credit"> © 2026 <span>Zestyra</span>. All rights reserved. </div>
+
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
